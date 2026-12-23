@@ -62,7 +62,7 @@ Unity 6.4 (6000.4.5f1)
 
 \## Video thuyết minh
 
-Đang cập nhật.
+https://www.youtube.com/watch?v=xulMzI-IB2Q
 
 
 
